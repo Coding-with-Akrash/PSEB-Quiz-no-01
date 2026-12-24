@@ -1,1 +1,1 @@
-# PSEB-Quiz-no-01
+# PSEB-Bootcamp-Quiz-no-01
